@@ -1,41 +1,38 @@
-# ☕ Learning Java
+# 🌐 Learning JavaScript
 
-Hi! I'm currently learning Java as part of my journey in programming and cybersecurity.
+Hi! I'm currently learning JavaScript as part of my journey in programming and cybersecurity.
 
 ## 📚 About Me
 
-I'm a beginner developer exploring Java step by step — focusing on understanding how things work rather than just memorizing syntax.
+I'm a beginner exploring JavaScript step by step — focusing on understanding logic, behavior, and how things work in real applications.
 
 ## 🧠 What I'm Learning
 
-* Java basics (syntax, variables, data types)
-* Object-Oriented Programming (OOP)
-* Working with classes and methods
-* Basic input/output
-* Writing clean and readable code
+* JavaScript basics (variables, data types, functions)
+* DOM manipulation
+* Events and user interaction
+* Working with APIs
+* Basic asynchronous programming (fetch, promises)
 
 ## 🛠 Practice
 
 In this repository, you’ll find:
 
-* Small exercises
-* Simple programs
-* Practice tasks
+* Small projects
+* Practice exercises
+* Simple interactive scripts
 * Experimental code
 
-These projects reflect my progress as I continue learning.
+These projects reflect my progress and learning process.
 
 ## 🚀 Goals
 
-* Build a strong foundation in Java
-* Improve problem-solving skills
-* Apply Java in real-world projects
-* Combine programming with cybersecurity knowledge
+* Build a strong foundation in JavaScript
+* Create interactive web applications
+* Understand frontend fundamentals
+* Combine JavaScript with cybersecurity concepts
 
 ## 📌 Note
 
-This is part of my learning journey — I'm constantly improving and expanding my skills.
+This repository is part of my learning journey — I'm continuously improving and expanding my skills.
 
-## 👩‍💻 Author
-
-Your Name
